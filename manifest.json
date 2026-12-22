@@ -1,0 +1,8 @@
+{
+  "display_name": "毛玻璃 · 酒馆原生连接入口",
+  "loading_order": 130,
+  "js": "index.js",
+  "author": "ASH",
+  "version": "1.0.0",
+  "auto_update": false
+}
